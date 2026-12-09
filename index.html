@@ -1,0 +1,1184 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#293b32">
+    <title>Roam &amp; Roast | India's Winter Travel Guide</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#home" class="brand">Roam &amp; Roast</a>
+            <nav class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#spots">Destinations</a>
+                <a href="#cafes">Cafés</a>
+                <a href="#tips">Travel Tips</a>
+                <a href="#itinerary">Day Plan</a>
+                <a href="#about">About Us</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="eyebrow">YOUR WINTER ESCAPE BEGINS HERE</p>
+                <h1>Find your winter wonderland.</h1>
+                <p class="hero-description">
+                    Explore India's most beautiful mountain escapes,
+                    discover cosy cafés and experience the magic of winter,
+                    one journey at a time.
+                </p>
+                <a href="#spots" class="hero-button">Explore Destinations</a>
+            </div>
+        </section>
+
+        <!-- Quick Explore Section -->
+        <section id="quick-explore" class="quick-explore">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="eyebrow">PLAN YOUR ESCAPE</span>
+                    <h2>Where Would You Like to Go?</h2>
+                    <p>
+                        Explore beautiful destinations, discover cosy cafés,
+                        and find your next winter getaway.
+                    </p>
+                </div>
+                <div class="explore-links">
+                    <a href="#manali">Manali</a>
+                    <a href="#gulmarg">Gulmarg</a>
+                    <a href="#auli">Auli</a>
+                    <a href="#shimla">Shimla</a>
+                    <a href="#tawang">Tawang</a>
+                    <a href="#spiti">Spiti Valley</a>
+                    <a href="#darjeeling">Darjeeling</a>
+                    <a href="#munnar">Munnar</a>
+                    <a href="#coorg">Coorg</a>
+                    <a href="#mussoorie">Mussoorie</a>
+                    <a href="#shillong">Shillong</a>
+                    <a href="#nainital">Nainital</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Destinations Section -->
+        <section class="spots-section" id="spots">
+            <div class="container">
+                <p class="section-label">EXPLORE &amp; DISCOVER</p>
+                <h2 class="section-title">Places worth slowing down for.</h2>
+                <p class="section-description">
+                    Discover breathtaking mountains, beautiful landscapes
+                    and charming winter destinations across India.
+                </p>
+
+                <!-- Destination Search -->
+                <div class="search-box">
+                    <input
+                        type="text"
+                        id="destinationSearch"
+                        placeholder="Search destinations like Manali, Munnar, Ooty..."
+                    >
+                    <p id="searchMessage"></p>
+                </div>
+
+                <!-- Destination Category Filters -->
+                <div class="destination-filters">
+                    <button class="filter-btn active" data-filter="all">All Destinations</button>
+                    <button class="filter-btn" data-filter="snow">Snow Destinations</button>
+                    <button class="filter-btn" data-filter="hill">Hill Stations</button>
+                    <button class="filter-btn" data-filter="nature">Nature Escapes</button>
+                </div>
+
+                <div class="cards-grid">
+                    <!-- Manali Card -->
+                    <article class="cafe-card" id="manali" data-category="snow hill">
+                        <img src="https://images.unsplash.com/photo-1510798831971-661eb04b3739?w=600" alt="Cosy wooden mountain cabin">
+                        <div class="card-content">
+                            <span class="category">WINTER ESCAPE</span>
+                            <h3>Manali</h3>
+                            <p class="location">Himachal Pradesh, India</p>
+                            <p class="card-description">
+                                Explore snow-covered mountains, pine forests,
+                                beautiful valleys and the charm of this popular
+                                Himalayan getaway.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- Gulmarg Card -->
+                    <article class="cafe-card" id="gulmarg" data-category="snow hill">
+                        <img src="https://images.unsplash.com/photo-1517299321609-52687d1bc55a?w=600" alt="Beautiful winter mountain landscape">
+                        <div class="card-content">
+                            <span class="category">SNOW PARADISE</span>
+                            <h3>Gulmarg</h3>
+                            <p class="location">Jammu &amp; Kashmir, India</p>
+                            <p class="card-description">
+                                Discover spectacular snow-covered slopes,
+                                gondola views and the peaceful beauty of
+                                Kashmir's mountain landscapes.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- Auli Card -->
+                    <article class="cafe-card" id="auli" data-category="snow hill">
+                        <img src="https://images.unsplash.com/photo-1454496522488-7a8e488e8606?w=600" alt="Himalayan mountain scenery">
+                        <div class="card-content">
+                            <span class="category">MOUNTAIN RETREAT</span>
+                            <h3>Auli</h3>
+                            <p class="location">Uttarakhand, India</p>
+                            <p class="card-description">
+                                Enjoy panoramic Himalayan views, snowy
+                                landscapes and scenic mountain surroundings
+                                in Uttarakhand.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- Shimla Card -->
+                    <article class="cafe-card" id="shimla" data-category="snow hill">
+                        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=600" alt="Snowy mountain landscape">
+                        <div class="card-content">
+                            <span class="category">WINTER CHARM</span>
+                            <h3>Shimla</h3>
+                            <p class="location">Himachal Pradesh, India</p>
+                            <p class="card-description">
+                                Experience colonial charm, beautiful snowy
+                                streets, scenic mountain views and peaceful
+                                winter mornings.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- Tawang Card -->
+                    <article class="cafe-card" id="tawang" data-category="snow hill nature">
+                        <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=600" alt="Majestic Himalayan mountains">
+                        <div class="card-content">
+                            <span class="category">HIDDEN GEM</span>
+                            <h3>Tawang</h3>
+                            <p class="location">Arunachal Pradesh, India</p>
+                            <p class="card-description">
+                                Discover magnificent monasteries,
+                                snow-covered mountains and the peaceful
+                                beauty of the Eastern Himalayas.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- Spiti Valley Card -->
+                    <article class="cafe-card" id="spiti" data-category="snow hill nature">
+                        <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?w=600" alt="Beautiful mountain landscape">
+                        <div class="card-content">
+                            <span class="category">MOUNTAIN ADVENTURE</span>
+                            <h3>Spiti Valley</h3>
+                            <p class="location">Himachal Pradesh, India</p>
+                            <p class="card-description">
+                                Explore dramatic mountain landscapes,
+                                ancient monasteries and the unique beauty
+                                of the Himalayan cold desert.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- Darjeeling Card -->
+                    <article class="cafe-card" id="darjeeling" data-category="hill nature">
+                        <img src="https://images.unsplash.com/photo-1544735716-392fe2489ffa?w=600" alt="Darjeeling mountain scenery">
+                        <div class="card-content">
+                            <span class="category">TEA GARDEN ESCAPE</span>
+                            <h3>Darjeeling</h3>
+                            <p class="location">West Bengal, India</p>
+                            <p class="card-description">
+                                Enjoy spectacular views of the Kanchenjunga
+                                range, peaceful tea gardens and the charm
+                                of the famous toy train.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- Munnar Card -->
+                    <article class="cafe-card" id="munnar" data-category="hill nature">
+                        <img src="https://images.unsplash.com/photo-1593693411515-c20261bcad6e?w=600" alt="Green tea plantations">
+                        <div class="card-content">
+                            <span class="category">GREEN PARADISE</span>
+                            <h3>Munnar</h3>
+                            <p class="location">Kerala, India</p>
+                            <p class="card-description">
+                                Discover endless tea plantations, misty hills,
+                                beautiful waterfalls and refreshing mountain air.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- Coorg Card -->
+                    <article class="cafe-card" id="coorg" data-category="nature">
+                        <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=600" alt="Lush green forest">
+                        <div class="card-content">
+                            <span class="category">NATURE RETREAT</span>
+                            <h3>Coorg</h3>
+                            <p class="location">Karnataka, India</p>
+                            <p class="card-description">
+                                Explore coffee plantations, peaceful forests,
+                                scenic waterfalls and relaxing nature stays.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- Mussoorie Card -->
+                    <article class="cafe-card" id="mussoorie" data-category="hill nature">
+                        <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600" alt="Beautiful mountain landscape">
+                        <div class="card-content">
+                            <span class="category">HILL STATION</span>
+                            <h3>Mussoorie</h3>
+                            <p class="location">Uttarakhand, India</p>
+                            <p class="card-description">
+                                Walk along charming mountain streets,
+                                admire beautiful valleys and enjoy peaceful
+                                views of the Himalayas.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- Shillong Card -->
+                    <article class="cafe-card" id="shillong" data-category="hill nature">
+                        <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=600" alt="Peaceful mountain lake">
+                        <div class="card-content">
+                            <span class="category">SCENIC GETAWAY</span>
+                            <h3>Shillong</h3>
+                            <p class="location">Meghalaya, India</p>
+                            <p class="card-description">
+                                Experience beautiful green hills, waterfalls,
+                                lakes and the unique culture of Northeast India.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- Nainital Card -->
+                    <article class="cafe-card" id="nainital" data-category="hill nature">
+                        <img src="https://images.unsplash.com/photo-1473116763249-2faaef81ccda?w=600" alt="Beautiful lake and mountain scenery">
+                        <div class="card-content">
+                            <span class="category">LAKESIDE ESCAPE</span>
+                            <h3>Nainital</h3>
+                            <p class="location">Uttarakhand, India</p>
+                            <p class="card-description">
+                                Enjoy peaceful lakeside walks, beautiful
+                                mountain views, boating and cosy
+                                hill-station experiences.
+                            </p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- My Favourites Section -->
+        <section class="favourites-section" id="favourites">
+            <div class="container">
+                <span class="section-label">YOUR PERSONAL COLLECTION</span>
+                <h2>My Favourite Destinations</h2>
+                <p class="section-description">
+                    Your saved destinations, all in one place.
+                </p>
+                <div class="cards-grid" id="favouriteCards"></div>
+                <p id="emptyFavourites">
+                    You haven't saved any destinations yet. Click the heart on a destination to add it here.
+                </p>
+            </div>
+        </section>
+
+        <!-- Cafes Section -->
+        <section class="spots-section" id="cafes">
+            <div class="container">
+                <p class="section-label">COFFEE &amp; CONNECTIONS</p>
+                <h2 class="section-title">A cosy corner for every journey.</h2>
+                <p class="section-description">
+                    Explore local cafés, heritage bakeries and coffee shops
+                    worth discovering during your travels across India.
+                </p>
+
+                <div class="cards-grid">
+                    <!-- MANALI -->
+                    <article class="cafe-card">
+                        <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=600" alt="Cosy café interior">
+                        <div class="card-content">
+                            <span class="category">MANALI</span>
+                            <h3>Johnson's Café</h3>
+                            <p class="location">Circuit House Road, Manali</p>
+                            <p class="card-description">
+                                A recognised Manali café listed in local
+                                restaurant directories. Check its current
+                                menu and timings before visiting.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="cafe-card">
+                        <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=600" alt="Warm coffee shop interior">
+                        <div class="card-content">
+                            <span class="category">MANALI</span>
+                            <h3>Drifters' Inn &amp; Café</h3>
+                            <p class="location">Old Manali, Himachal Pradesh</p>
+                            <p class="card-description">
+                                A café and accommodation listing in Old
+                                Manali, suitable for travellers exploring
+                                the mountain town.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- GULMARG -->
+                    <article class="cafe-card">
+                        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600" alt="Freshly prepared coffee">
+                        <div class="card-content">
+                            <span class="category">GULMARG</span>
+                            <h3>Northwind Café</h3>
+                            <p class="location">Gulmarg, Jammu &amp; Kashmir</p>
+                            <p class="card-description">
+                                A listed café and pizza restaurant in
+                                Gulmarg for visitors exploring the
+                                surrounding mountain scenery.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="cafe-card">
+                        <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=600" alt="Café seating area">
+                        <div class="card-content">
+                            <span class="category">GULMARG</span>
+                            <h3>The Gulmarg Cafeteria</h3>
+                            <p class="location">Gulmarg, Jammu &amp; Kashmir</p>
+                            <p class="card-description">
+                                A listed multi-cuisine food stop for
+                                travellers taking a break during their
+                                Gulmarg visit.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- SHIMLA -->
+                    <article class="cafe-card">
+                        <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=600" alt="Coffee cup">
+                        <div class="card-content">
+                            <span class="category">SHIMLA</span>
+                            <h3>Wake &amp; Bake</h3>
+                            <p class="location">Mall Road, Shimla</p>
+                            <p class="card-description">
+                                A well-known café on Mall Road, listed
+                                for its breakfast, bakery items and
+                                coffee.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="cafe-card">
+                        <img src="https://images.unsplash.com/photo-1559305616-3f99cd43e353?w=600" alt="Restaurant café interior">
+                        <div class="card-content">
+                            <span class="category">SHIMLA</span>
+                            <h3>Café Simla Times</h3>
+                            <p class="location">Mall Road, Shimla</p>
+                            <p class="card-description">
+                                A café and restaurant located within
+                                Hotel Willow Banks, known for its
+                                distinctive dining atmosphere.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- SPITI VALLEY -->
+                    <article class="cafe-card">
+                        <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=600" alt="Coffee being brewed">
+                        <div class="card-content">
+                            <span class="category">SPITI VALLEY</span>
+                            <h3>Sol Café</h3>
+                            <p class="location">Kaza, Himachal Pradesh</p>
+                            <p class="card-description">
+                                A recognised café in Kaza, offering
+                                visitors a place to enjoy food and
+                                refreshments in Spiti Valley.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="cafe-card">
+                        <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=600" alt="Cosy café">
+                        <div class="card-content">
+                            <span class="category">SPITI VALLEY</span>
+                            <h3>The Himalayan Café</h3>
+                            <p class="location">Kaza, Himachal Pradesh</p>
+                            <p class="card-description">
+                                A popular Kaza café listed for Indian,
+                                Chinese and café-style food.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="cafe-card">
+                        <img src="https://images.unsplash.com/photo-1559925393-8be0ec4767c8?w=600" alt="Café dining space">
+                        <div class="card-content">
+                            <span class="category">SPITI VALLEY</span>
+                            <h3>Café Zomsa</h3>
+                            <p class="location">Kaza, Himachal Pradesh</p>
+                            <p class="card-description">
+                                A listed Kaza café known for its Italian
+                                food and relaxed café setting.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="cafe-card">
+                        <img src="https://images.unsplash.com/photo-1493857671505-72967e2e2760?w=600" alt="Warm café interior">
+                        <div class="card-content">
+                            <span class="category">SPITI VALLEY</span>
+                            <h3>Café Piti</h3>
+                            <p class="location">Kaza, Himachal Pradesh</p>
+                            <p class="card-description">
+                                A café listing in Kaza offering another
+                                local dining option for visitors.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- DARJEELING -->
+                    <article class="cafe-card">
+                        <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=600" alt="Fresh bakery pastries">
+                        <div class="card-content">
+                            <span class="category">DARJEELING</span>
+                            <h3>Glenary's</h3>
+                            <p class="location">Nehru Road, Darjeeling</p>
+                            <p class="card-description">
+                                A heritage bakery and restaurant known
+                                for its baked treats, cakes and
+                                classic dining experience.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="cafe-card">
+                        <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=600" alt="Coffee and breakfast">
+                        <div class="card-content">
+                            <span class="category">DARJEELING</span>
+                            <h3>Keventers</h3>
+                            <p class="location">Nehru Road, Darjeeling</p>
+                            <p class="card-description">
+                                A long-established Darjeeling food
+                                destination known for its breakfast
+                                and rooftop terrace.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- MUNNAR -->
+                    <article class="cafe-card">
+                        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600" alt="Coffee preparation">
+                        <div class="card-content">
+                            <span class="category">MUNNAR</span>
+                            <h3>Tea Tales Café</h3>
+                            <p class="location">Munnar, Kerala</p>
+                            <p class="card-description">
+                                A listed Munnar café for visitors
+                                interested in coffee and refreshments
+                                during their tea-country getaway.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="cafe-card">
+                        <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=600" alt="Café interior">
+                        <div class="card-content">
+                            <span class="category">MUNNAR</span>
+                            <h3>Planter's Café</h3>
+                            <p class="location">Munnar region, Kerala</p>
+                            <p class="card-description">
+                                A café listing in the Munnar region
+                                where visitors can enjoy coffee,
+                                cakes and a relaxed break.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- COORG -->
+                    <article class="cafe-card">
+                        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600" alt="Fresh coffee">
+                        <div class="card-content">
+                            <span class="category">COORG</span>
+                            <h3>Chimmy's Café and Roastery</h3>
+                            <p class="location">Madikeri, Karnataka</p>
+                            <p class="card-description">
+                                A coffee-focused destination in Madikeri
+                                for visitors interested in the coffee
+                                culture of Coorg.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="cafe-card">
+                        <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=600" alt="Coffee cup on a table">
+                        <div class="card-content">
+                            <span class="category">COORG</span>
+                            <h3>Big Cup Café</h3>
+                            <p class="location">Madikeri, Karnataka</p>
+                            <p class="card-description">
+                                A listed café and roastery in Madikeri
+                                for exploring the region's coffee
+                                culture.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- MUSSOORIE -->
+                    <article class="cafe-card">
+                        <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=600" alt="Cosy coffee shop">
+                        <div class="card-content">
+                            <span class="category">MUSSOORIE</span>
+                            <h3>Café By The Way</h3>
+                            <p class="location">Mall Road, Mussoorie</p>
+                            <p class="card-description">
+                                A café on Mall Road listed for its
+                                coffee, food and comfortable
+                                café atmosphere.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="cafe-card">
+                        <img src="https://images.unsplash.com/photo-1559925393-8be0ec4767c8?w=600" alt="Modern café interior">
+                        <div class="card-content">
+                            <span class="category">MUSSOORIE</span>
+                            <h3>Little Llama Café</h3>
+                            <p class="location">Mussoorie, Uttarakhand</p>
+                            <p class="card-description">
+                                A listed café offering Italian-style
+                                food in the hill-station setting
+                                of Mussoorie.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- SHILLONG -->
+                    <article class="cafe-card">
+                        <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=600" alt="Music-themed café interior">
+                        <div class="card-content">
+                            <span class="category">SHILLONG</span>
+                            <h3>Dylan's Café</h3>
+                            <p class="location">Laitumkhrah, Shillong</p>
+                            <p class="card-description">
+                                A music-themed café known for its
+                                Bob Dylan inspiration and relaxed
+                                atmosphere.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="cafe-card">
+                        <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=600" alt="Bakery treats">
+                        <div class="card-content">
+                            <span class="category">SHILLONG</span>
+                            <h3>Cherry Bean Café</h3>
+                            <p class="location">Police Bazaar, Shillong</p>
+                            <p class="card-description">
+                                A listed Shillong café and bakery
+                                destination for coffee and baked
+                                refreshments.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- MANALI -->
+                    <article class="cafe-card">
+                        <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=600" alt="Riverside cafe">
+                        <div class="card-content">
+                            <span class="category">MANALI</span>
+                            <h3>Wabi Café</h3>
+                            <p class="location">Aleo, Manali</p>
+                            <p class="card-description">
+                                A stylish riverside café with mountain views,
+                                coffee and a varied food menu.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="cafe-card">
+                        <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=600" alt="Wooden cafe interior">
+                        <div class="card-content">
+                            <span class="category">MANALI</span>
+                            <h3>Café 1947</h3>
+                            <p class="location">Bahang, Manali</p>
+                            <p class="card-description">
+                                A well-known riverside dining spot with
+                                Italian-inspired food and a lively atmosphere.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- GULMARG -->
+                    <article class="cafe-card">
+                        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600" alt="Specialty coffee">
+                        <div class="card-content">
+                            <span class="category">GULMARG</span>
+                            <h3>Complex Doppio</h3>
+                            <p class="location">Hotel Lupin, Gulmarg</p>
+                            <p class="card-description">
+                                A specialty coffee café offering a warm
+                                indoor stop in the middle of the mountain cold.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- AULI -->
+                    <article class="cafe-card">
+                        <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=600" alt="Mountain cafe">
+                        <div class="card-content">
+                            <span class="category">AULI</span>
+                            <h3>Rumi's Escape</h3>
+                            <p class="location">Sunil Road, Auli</p>
+                            <p class="card-description">
+                                A mountain-view café with comfortable seating,
+                                coffee and Italian-inspired food.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="cafe-card">
+                        <img src="https://images.unsplash.com/photo-1559925393-8be0ec4767c8?w=600" alt="Cafe seating">
+                        <div class="card-content">
+                            <span class="category">AULI</span>
+                            <h3>The Ski Story Café</h3>
+                            <p class="location">Casa Himalaya, Auli</p>
+                            <p class="card-description">
+                                A mountain café known for its welcoming
+                                atmosphere and views of the Himalayan ranges.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- SHIMLA -->
+                    <article class="cafe-card">
+                        <img src="https://images.unsplash.com/photo-1559305616-3f99cd43e353?w=600" alt="Cafe interior">
+                        <div class="card-content">
+                            <span class="category">SHIMLA</span>
+                            <h3>Hide Out Café</h3>
+                            <p class="location">Mall Road, Shimla</p>
+                            <p class="card-description">
+                                A comfortable café popular for coffee,
+                                breakfast, sandwiches and desserts.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="cafe-card">
+                        <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=600" alt="Coffee cup">
+                        <div class="card-content">
+                            <span class="category">SHIMLA</span>
+                            <h3>Café Sol</h3>
+                            <p class="location">Mall Road, Shimla</p>
+                            <p class="card-description">
+                                A multi-cuisine café known for its terrace
+                                atmosphere and views over Shimla.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- TAWANG -->
+                    <article class="cafe-card">
+                        <img src="https://images.unsplash.com/photo-1493857671505-72967e2e2760?w=600" alt="Cozy cafe">
+                        <div class="card-content">
+                            <span class="category">TAWANG</span>
+                            <h3>Be Happy Café</h3>
+                            <p class="location">Old Market, Tawang</p>
+                            <p class="card-description">
+                                A cosy café known for coffee, desserts
+                                and comforting food in the mountain town.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="cafe-card">
+                        <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=600" alt="Coffee house">
+                        <div class="card-content">
+                            <span class="category">TAWANG</span>
+                            <h3>Dharma Coffee House &amp; Library</h3>
+                            <p class="location">AIR Gompa Road, Tawang</p>
+                            <p class="card-description">
+                                A peaceful coffee house combining warm
+                                beverages with a relaxed reading atmosphere.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- SPITI VALLEY -->
+                    <article class="cafe-card">
+                        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600" alt="Hot coffee">
+                        <div class="card-content">
+                            <span class="category">SPITI VALLEY</span>
+                            <h3>Cold Desert Café</h3>
+                            <p class="location">Main Road, Kaza</p>
+                            <p class="card-description">
+                                A traveller-friendly café known for local
+                                comfort food, hot drinks and a relaxed setting.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- DARJEELING -->
+                    <article class="cafe-card">
+                        <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=600" alt="Coffee shop">
+                        <div class="card-content">
+                            <span class="category">DARJEELING</span>
+                            <h3>Himalayan Coffee</h3>
+                            <p class="location">Nehru Road, Darjeeling</p>
+                            <p class="card-description">
+                                A specialty coffee stop known for freshly
+                                prepared coffee, desserts and breakfast.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="cafe-card">
+                        <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=600" alt="Rooftop tea cafe">
+                        <div class="card-content">
+                            <span class="category">DARJEELING</span>
+                            <h3>Machhan Tea Bar</h3>
+                            <p class="location">Chauk Bazaar, Darjeeling</p>
+                            <p class="card-description">
+                                A rooftop tea and café stop offering
+                                scenic views of Darjeeling town.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- MUNNAR -->
+                    <article class="cafe-card">
+                        <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=600" alt="Small coffee shop">
+                        <div class="card-content">
+                            <span class="category">MUNNAR</span>
+                            <h3>The Steaming Mug</h3>
+                            <p class="location">Post Office Junction, Munnar</p>
+                            <p class="card-description">
+                                A small town café offering coffee and
+                                refreshments for a relaxing break.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="cafe-card">
+                        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600" alt="Tea and coffee">
+                        <div class="card-content">
+                            <span class="category">MUNNAR</span>
+                            <h3>Tea Scoup</h3>
+                            <p class="location">Iruttukanam, Munnar</p>
+                            <p class="card-description">
+                                A tea-focused café where visitors can
+                                explore local tea flavours and refreshments.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="cafe-card">
+                        <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=600" alt="Coffee and breakfast">
+                        <div class="card-content">
+                            <span class="category">MUNNAR</span>
+                            <h3>Taste the Brews</h3>
+                            <p class="location">Moolakadai, Munnar</p>
+                            <p class="card-description">
+                                A small café known for tea varieties,
+                                breakfast options and a relaxed atmosphere.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- COORG -->
+                    <article class="cafe-card">
+                        <img src="https://images.unsplash.com/photo-1493857671505-72967e2e2760?w=600" alt="Coffee store">
+                        <div class="card-content">
+                            <span class="category">COORG</span>
+                            <h3>Ainmane Café &amp; Speciality Store</h3>
+                            <p class="location">College Road, Madikeri</p>
+                            <p class="card-description">
+                                A coffee-focused café and speciality store
+                                featuring local Coorg products.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="cafe-card">
+                        <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=600" alt="Artisan coffee shop">
+                        <div class="card-content">
+                            <span class="category">COORG</span>
+                            <h3>Agastya Coffee Café &amp; Store</h3>
+                            <p class="location">Dechoor, Madikeri</p>
+                            <p class="card-description">
+                                A specialty coffee destination with
+                                manual brewing and an attached store.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="cafe-card">
+                        <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=600" alt="Heritage style cafe">
+                        <div class="card-content">
+                            <span class="category">COORG</span>
+                            <h3>The Wheel Café</h3>
+                            <p class="location">Madikeri, Coorg</p>
+                            <p class="card-description">
+                                A cosy destination café with a homely
+                                atmosphere, coffee and relaxed seating.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- MUSSOORIE -->
+                    <article class="cafe-card">
+                        <img src="https://images.unsplash.com/photo-1559925393-8be0ec4767c8?w=600" alt="Garden cafe">
+                        <div class="card-content">
+                            <span class="category">MUSSOORIE</span>
+                            <h3>Café Tea Totaler</h3>
+                            <p class="location">Mall Road, Mussoorie</p>
+                            <p class="card-description">
+                                A garden-style café popular for its
+                                outdoor seating, coffee and desserts.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="cafe-card">
+                        <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=600" alt="Peaceful cafe">
+                        <div class="card-content">
+                            <span class="category">MUSSOORIE</span>
+                            <h3>Café Anahata</h3>
+                            <p class="location">Happy Valley, Mussoorie</p>
+                            <p class="card-description">
+                                A scenic café near the Tibetan Buddhist
+                                temple, known for its relaxed atmosphere.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="cafe-card">
+                        <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=600" alt="Bakery and pastries">
+                        <div class="card-content">
+                            <span class="category">MUSSOORIE</span>
+                            <h3>Landour Bakehouse</h3>
+                            <p class="location">Sisters Bazaar, Landour</p>
+                            <p class="card-description">
+                                An old-world bakery café known for cakes,
+                                pastries and a charming hill-town setting.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- SHILLONG -->
+                    <article class="cafe-card">
+                        <img src="https://images.unsplash.com/photo-1559305616-3f99cd43e353?w=600" alt="Cafe interior">
+                        <div class="card-content">
+                            <span class="category">SHILLONG</span>
+                            <h3>Three Pines Café</h3>
+                            <p class="location">Redcross Lower, Shillong</p>
+                            <p class="card-description">
+                                A relaxed neighbourhood café known for
+                                coffee, comfort food and a cosy setting.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="cafe-card">
+                        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600" alt="Tea and snacks">
+                        <div class="card-content">
+                            <span class="category">SHILLONG</span>
+                            <h3>Chaiko - Chai Lovers Unite</h3>
+                            <p class="location">Police Bazaar, Shillong</p>
+                            <p class="card-description">
+                                A tea house specialising in flavoured chai,
+                                homemade snacks and comforting beverages.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- NAINITAL -->
+                    <article class="cafe-card">
+                        <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=600" alt="Modern lake view cafe">
+                        <div class="card-content">
+                            <span class="category">NAINITAL</span>
+                            <h3>The Hazelnut Factory</h3>
+                            <p class="location">Mall Road, Mallital</p>
+                            <p class="card-description">
+                                A modern café known for specialty coffee,
+                                desserts and its lake-facing setting.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="cafe-card">
+                        <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=600" alt="Lake view cafe">
+                        <div class="card-content">
+                            <span class="category">NAINITAL</span>
+                            <h3>Café LakeSide</h3>
+                            <p class="location">Mallital, Nainital</p>
+                            <p class="card-description">
+                                A lakeside café and restaurant where
+                                visitors can enjoy food with views of Naini Lake.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="cafe-card">
+                        <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=600" alt="Bakery cafe">
+                        <div class="card-content">
+                            <span class="category">NAINITAL</span>
+                            <h3>Sakley's Restaurant &amp; Pastry Shop</h3>
+                            <p class="location">Mallital, Nainital</p>
+                            <p class="card-description">
+                                A heritage-style restaurant and pastry shop
+                                known for cakes, desserts and breakfast.
+                            </p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Travel Tips Section -->
+        <section class="tips-section" id="tips">
+            <div class="container">
+                <p class="section-label">TRAVEL SMARTER</p>
+                <h2 class="section-title">A little preparation goes a long way.</h2>
+                <p class="section-description">
+                    Make your winter getaway comfortable, memorable
+                    and stress-free with a few simple travel essentials.
+                </p>
+                <div class="tips-grid">
+                    <article class="tip-card">
+                        <div class="tip-icon">❄</div>
+                        <h3>Dress in Layers</h3>
+                        <p>
+                            Carry warm jackets, sweaters, gloves and
+                            comfortable winter clothing to stay cosy
+                            in chilly mountain weather.
+                        </p>
+                    </article>
+                    <article class="tip-card">
+                        <div class="tip-icon">🎒</div>
+                        <h3>Pack Smart</h3>
+                        <p>
+                            Keep your travel essentials, medicines,
+                            toiletries, power bank and important
+                            documents organised.
+                        </p>
+                    </article>
+                    <article class="tip-card">
+                        <div class="tip-icon">📸</div>
+                        <h3>Capture Memories</h3>
+                        <p>
+                            Carry your camera or phone to capture
+                            beautiful landscapes, mountain sunsets
+                            and unforgettable moments.
+                        </p>
+                    </article>
+                    <article class="tip-card">
+                        <div class="tip-icon">☕</div>
+                        <h3>Stay Hydrated</h3>
+                        <p>
+                            Carry a reusable water bottle and enjoy
+                            warm beverages while exploring beautiful
+                            winter destinations.
+                        </p>
+                    </article>
+                    <article class="tip-card">
+                        <div class="tip-icon">🗺</div>
+                        <h3>Plan Ahead</h3>
+                        <p>
+                            Check weather forecasts, road conditions,
+                            accommodation and local travel advisories
+                            before departure.
+                        </p>
+                    </article>
+                    <article class="tip-card">
+                        <div class="tip-icon">🏔</div>
+                        <h3>Explore Responsibly</h3>
+                        <p>
+                            Respect local traditions, avoid littering
+                            and help preserve the natural beauty
+                            of mountain destinations.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Day Plan Section -->
+        <section class="itinerary-section" id="itinerary">
+            <div class="container">
+                <p class="section-label">YOUR PERFECT GETAWAY</p>
+                <h2 class="section-title">A Day Filled With Little Adventures.</h2>
+                <p class="section-description">
+                    From peaceful mountain mornings to cosy café evenings,
+                    discover a sample day of exploring, relaxing and enjoying
+                    the little moments of your journey.
+                    Activities and travel times may vary by destination.
+                </p>
+                <div class="timeline">
+                    <article class="timeline-item">
+                        <div class="timeline-time"><time>07:00 AM</time></div>
+                        <div class="timeline-content">
+                            <span class="category">GOOD MORNING</span>
+                            <h3>Wake Up to Mountain Views</h3>
+                            <p>
+                                Start your day with fresh mountain air,
+                                beautiful sunrise views and a peaceful
+                                morning walk.
+                            </p>
+                        </div>
+                    </article>
+                    <article class="timeline-item">
+                        <div class="timeline-time"><time>09:00 AM</time></div>
+                        <div class="timeline-content">
+                            <span class="category">FOOD &amp; COFFEE</span>
+                            <h3>Breakfast at a Local Café</h3>
+                            <p>
+                                Visit a charming local café, enjoy
+                                a delicious breakfast and try the
+                                region's special food and coffee.
+                            </p>
+                        </div>
+                    </article>
+                    <article class="timeline-item">
+                        <div class="timeline-time"><time>11:00 AM</time></div>
+                        <div class="timeline-content">
+                            <span class="category">EXPLORE</span>
+                            <h3>Discover Local Attractions</h3>
+                            <p>
+                                Visit famous viewpoints, gardens,
+                                lakes, waterfalls and other beautiful
+                                attractions around the destination.
+                            </p>
+                        </div>
+                    </article>
+                    <article class="timeline-item">
+                        <div class="timeline-time"><time>01:30 PM</time></div>
+                        <div class="timeline-content">
+                            <span class="category">LUNCH TIME</span>
+                            <h3>Taste the Local Flavours</h3>
+                            <p>
+                                Take a break and enjoy a traditional
+                                local lunch. Discover new flavours
+                                and regional specialities.
+                            </p>
+                        </div>
+                    </article>
+                    <article class="timeline-item">
+                        <div class="timeline-time"><time>03:30 PM</time></div>
+                        <div class="timeline-content">
+                            <span class="category">ADVENTURE</span>
+                            <h3>Explore Something New</h3>
+                            <p>
+                                Enjoy a scenic walk, visit a local market,
+                                try a suitable outdoor activity or
+                                capture beautiful photographs.
+                            </p>
+                        </div>
+                    </article>
+                    <article class="timeline-item">
+                        <div class="timeline-time"><time>05:30 PM</time></div>
+                        <div class="timeline-content">
+                            <span class="category">COSY EVENING</span>
+                            <h3>Sunset, Coffee &amp; Memories</h3>
+                            <p>
+                                Find a peaceful spot to watch the sunset,
+                                enjoy a warm drink and end the day
+                                with beautiful memories.
+                            </p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section class="about-section" id="about">
+            <div class="container about-container">
+                <div class="about-content">
+                    <p class="section-label">OUR LITTLE STORY</p>
+                    <h2 class="section-title">A little story behind every journey.</h2>
+                    <p class="about-description">
+                        Roam &amp; Roast is your little guide to discovering
+                        beautiful destinations across India. From
+                        snow-covered mountains to cosy cafés, we bring
+                        together places worth exploring.
+                    </p>
+                    <p class="about-description">
+                        Whether you dream of a peaceful morning in Manali,
+                        snowy adventures in Gulmarg or breathtaking
+                        Himalayan views in Auli, every journey begins
+                        with a little curiosity.
+                    </p>
+                    <a href="#spots" class="about-button">Explore Our Guide</a>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=800" alt="Warm and inviting coffee shop interior">
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Us Section -->
+        <section class="contact-section" id="contact">
+            <div class="container contact-container">
+                <p class="section-label">LET'S CONNECT</p>
+                <h2 class="section-title">Every journey starts with a hello.</h2>
+                <p class="contact-description">
+                    Have a destination in mind or looking for travel
+                    inspiration? We'd love to hear from you.
+                    Let's make your next journey memorable.
+                </p>
+                <a href="mailto:aksharavgs@gmail.com" class="contact-button">Get in Touch</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Website Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h2>Roam &amp; Roast</h2>
+                    <p>
+                        Find your place. Sip your moment.
+                        Make every journey memorable.
+                    </p>
+                </div>
+                <div class="footer-links">
+                    <h3>Explore</h3>
+                    <a href="#home">Home</a>
+                    <a href="#spots">Destinations</a>
+                    <a href="#cafes">Cafés</a>
+                    <a href="#tips">Travel Tips</a>
+                    <a href="#itinerary">Day Plan</a>
+                    <a href="#about">About Us</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div class="footer-note">
+                    <h3>A Little Reminder</h3>
+                    <p>
+                        Take the scenic route, enjoy the little things
+                        and never rush a good cup of coffee.
+                    </p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Roam &amp; Roast. All Rights Reserved.</p>
+                <p>Designed &amp; Developed by <strong>Akshara</strong></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
